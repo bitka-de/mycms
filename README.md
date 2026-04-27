@@ -26,6 +26,13 @@ mycms ist ein einfaches Content-Management-System auf Basis von Laravel.
 	php artisan serve
 	```
 
+## Standard-Login
+
+Super-Admin:
+
+- **E-Mail:** admin@admin.com
+- **Passwort:** 123456  
+
 ## Lizenz
 
 Dieses Projekt steht unter der MIT-Lizenz.
