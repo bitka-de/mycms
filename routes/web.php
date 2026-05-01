@@ -12,3 +12,15 @@ Route::middleware(['auth'])
     Route::get('/', DashboardController::class)
       ->name('admin.dashboard');
   });
+
+
+  Route::middleware(['auth'])
+    ->prefix('admin')
+    ->name('admin.')
+    ->group(function () {
+        Route::resource('pages', \App\Http\Controllers\Admin\PageController::class);
+    });
+
+
+    Route::get('/{slug}', [\App\Http\Controllers\PageController::class, 'show'])
+    ->name('pages.show');
